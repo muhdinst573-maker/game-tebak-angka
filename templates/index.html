@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Game Tebak Angka</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 18px;
+        }
+        button {
+            background: lime;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎮 GAME TEBAK ANGKA</h1>
+    <p>Aku punya angka dari <b>1 sampai 10</b></p>
+
+    <form method="POST">
+        <input type="number" name="tebakan" required>
+        <br><br>
+        <button type="submit">TEBAK!</button>
+    </form>
+
+    <h3>{{ pesan }}</h3>
+</body>
+</html>
